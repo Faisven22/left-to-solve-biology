@@ -225,7 +225,7 @@ def main():
             "T_plus_upper": l_hi_p,
         },
     }
-    print(json.dumps(result, indent=2))
+    print(json.dumps(result))
 
 
 if __name__ == "__main__":
